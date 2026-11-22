@@ -1,0 +1,4 @@
+pandas>=2.2,<3
+pyarrow>=17
+fyers-apiv3>=3.0
+keyring>=25.7,<26
